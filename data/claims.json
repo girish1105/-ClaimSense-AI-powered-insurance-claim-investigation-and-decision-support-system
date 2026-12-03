@@ -1,0 +1,151 @@
+[
+    {
+        "claim_id": "CLM1001",
+        "customer_name": "Aarav Mehta",
+        "policy_type": "Comprehensive",
+        "policy_number": "POL1001",
+        "policy_valid_until": "2027-03-31",
+        "incident_date": "2026-10-12",
+        "claim_submission_date": "2026-10-14",
+        "vehicle_type": "Car",
+        "vehicle_age": 3,
+        "claim_amount": 85000,
+        "repair_estimate": 80000,
+        "previous_claim_count": 0,
+        "documents_submitted": [
+            "RC",
+            "Driving License",
+            "Repair Estimate",
+            "Photos"
+        ],
+        "incident_description": "Minor collision with a roadside barrier causing front bumper damage.",
+        "investigation_status": "Pending"
+    },
+
+    {
+        "claim_id": "CLM1002",
+        "customer_name": "Riya Sen",
+        "policy_type": "Third Party",
+        "policy_number": "POL1002",
+        "policy_valid_until": "2027-01-20",
+        "incident_date": "2026-09-18",
+        "claim_submission_date": "2026-09-21",
+        "vehicle_type": "Car",
+        "vehicle_age": 5,
+        "claim_amount": 120000,
+        "repair_estimate": 115000,
+        "previous_claim_count": 1,
+        "documents_submitted": [
+            "RC",
+            "Driving License",
+            "Police Report"
+        ],
+        "incident_description": "Accident involving another vehicle at a traffic signal.",
+        "investigation_status": "Pending"
+    },
+
+    {
+        "claim_id": "CLM1003",
+        "customer_name": "Kabir Das",
+        "policy_type": "Comprehensive",
+        "policy_number": "POL1003",
+        "policy_valid_until": "2027-05-15",
+        "incident_date": "2026-08-10",
+        "claim_submission_date": "2026-08-11",
+        "vehicle_type": "SUV",
+        "vehicle_age": 2,
+        "claim_amount": 250000,
+        "repair_estimate": 245000,
+        "previous_claim_count": 0,
+        "documents_submitted": [
+            "RC",
+            "Driving License",
+            "Repair Estimate",
+            "Survey Report"
+        ],
+        "incident_description": "Vehicle suffered significant side damage after collision with another car.",
+        "investigation_status": "Pending"
+    }
+    ,
+    {
+    "claim_id": "CLM1004",
+    "customer_name": "Neha Roy",
+    "policy_type": "Comprehensive",
+    "policy_number": "POL1004",
+    "policy_valid_until": "2027-07-31",
+    "incident_date": "2026-11-01",
+    "claim_submission_date": "2026-11-03",
+    "vehicle_type": "Hatchback",
+    "vehicle_age": 6,
+    "claim_amount": 50000,
+    "repair_estimate": null,
+    "previous_claim_count": 1,
+    "documents_submitted": [
+        "RC",
+        "Driving License"
+    ],
+    "incident_description": "Rear side damage caused while reversing in parking lot.",
+    "investigation_status": "Pending"
+    },
+    {
+    "claim_id": "CLM1005",
+    "customer_name": "Arjun Nair",
+    "policy_type": "Zero Depreciation",
+    "policy_number": "POL1005",
+    "policy_valid_until": "2027-02-28",
+    "incident_date": "2026-10-20",
+    "claim_submission_date": "2026-10-22",
+    "vehicle_type": "SUV",
+    "vehicle_age": 1,
+    "claim_amount": 175000,
+    "repair_estimate": 170000,
+    "previous_claim_count": 0,
+    "documents_submitted": [
+        "RC",
+        "Driving License",
+        "Repair Estimate",
+        "Survey Report"
+    ],
+    "incident_description": "Major front-end accident after collision with roadside object.",
+    "investigation_status": "Pending"
+    },
+    {
+    "claim_id": "CLM1006",
+    "customer_name": "Sana Khan",
+    "policy_type": "Comprehensive",
+    "policy_number": "POL1006",
+    "policy_valid_until": "2027-04-30",
+    "incident_date": "2026-09-05",
+    "claim_submission_date": "2026-09-06",
+    "vehicle_type": "Car",
+    "vehicle_age": 4,
+    "claim_amount": 300000,
+    "repair_estimate": 130000,
+    "previous_claim_count": 3,
+    "documents_submitted": [
+        "RC",
+        "Driving License"
+    ],
+    "incident_description": "Engine damage reported after driving through flooded roads during heavy rain.",
+    "investigation_status": "Pending"
+    },
+    {
+    "claim_id": "CLM1007",
+    "customer_name": "Dev Malhotra",
+    "policy_type": "Third Party",
+    "policy_number": "POL1007",
+    "policy_valid_until": "2027-06-30",
+    "incident_date": "",
+    "claim_submission_date": "2026-11-10",
+    "vehicle_type": "Car",
+    "vehicle_age": null,
+    "claim_amount": 90000,
+    "repair_estimate": 85000,
+    "previous_claim_count": 2,
+    "documents_submitted": [
+        "RC"
+    ],
+    "incident_description": "Reported collision with another vehicle. Incident details unclear.",
+    "investigation_status": "Pending"
+    }
+]

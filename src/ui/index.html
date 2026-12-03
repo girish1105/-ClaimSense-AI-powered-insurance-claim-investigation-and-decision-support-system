@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClaimSense Investigation Console</title>
+  <link rel="stylesheet" href="/ui/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Insurance decision support</p>
+      <h1>ClaimSense</h1>
+    </div>
+    <span id="apiStatus" class="status-chip">Checking API...</span>
+  </header>
+
+  <nav class="nav" aria-label="Primary">
+    <button class="nav-button active" data-section="dashboard">Dashboard</button>
+    <button class="nav-button" data-section="submission">Submit claim</button>
+    <button class="nav-button" data-section="investigation">Investigation</button>
+    <button class="nav-button" data-section="chatbot">Chatbot</button>
+  </nav>
+
+  <main>
+    <section id="dashboard" class="view active">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Operational overview</p>
+          <h2>Claims dashboard</h2>
+        </div>
+        <button id="refreshDashboard" class="secondary">Refresh</button>
+      </div>
+      <div id="dashboardCards" class="cards"></div>
+      <div class="panel">
+        <h3>Claims</h3>
+        <div id="claimsTable" class="table-wrap"></div>
+      </div>
+    </section>
+
+    <section id="submission" class="view">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Claim intake</p>
+          <h2>Submit claim</h2>
+        </div>
+      </div>
+      <form id="claimForm" class="form-grid panel">
+        <label>Customer name<input name="customer_name" required></label>
+        <label>Policy type
+          <select name="policy_type" required>
+            <option value="Comprehensive">Comprehensive</option>
+            <option value="Third Party">Third Party</option>
+            <option value="Zero Depreciation">Zero Depreciation</option>
+          </select>
+        </label>
+        <label>Policy number<input name="policy_number" required></label>
+        <label>Policy valid until<input name="policy_valid_until" type="date" required></label>
+        <label>Incident date<input name="incident_date" type="date"></label>
+        <label>Submission date<input name="claim_submission_date" type="date" required></label>
+        <label>Vehicle type<input name="vehicle_type" required></label>
+        <label>Vehicle age<input name="vehicle_age" type="number" min="0"></label>
+        <label>Claim amount<input name="claim_amount" type="number" min="1" required></label>
+        <label>Repair estimate<input name="repair_estimate" type="number" min="0"></label>
+        <label>Previous claims<input name="previous_claim_count" type="number" min="0" value="0" required></label>
+        <label>Documents submitted
+          <input name="documents_submitted" placeholder="RC, Driving License">
+        </label>
+        <label class="wide">Incident description
+          <textarea name="incident_description" rows="4" required></textarea>
+        </label>
+        <div class="wide actions">
+          <button type="submit">Submit claim</button>
+          <span id="submissionMessage" class="message"></span>
+        </div>
+      </form>
+    </section>
+
+    <section id="investigation" class="view">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Evidence review</p>
+          <h2>Claim investigation</h2>
+        </div>
+        <div class="inline-actions">
+          <select id="investigationClaim"></select>
+          <button id="analyseClaim" class="secondary">Analyse</button>
+          <button id="runAgent">Run agent</button>
+        </div>
+      </div>
+      <div id="investigationLoading" class="loading hidden">Analysing claim...</div>
+      <div id="investigationError" class="error hidden"></div>
+      <div id="investigationOutput" class="investigation-grid"></div>
+      <div id="approvalPanel" class="approval-panel hidden">
+        <h3>Human approval required</h3>
+        <p id="approvalRecommendation"></p>
+        <label>
+          <input id="approvalConfirmed" type="checkbox">
+          I confirm applying the selected decision
+        </label>
+        <p id="approvalMessage" role="status" aria-live="polite"></p>
+        <div class="inline-actions">
+          <button type="button" class="secondary approval-decision" data-decision="approve">Approve recommendation</button>
+          <button type="button" class="secondary approval-decision" data-decision="reject">Reject claim</button>
+          <button type="button" class="secondary approval-decision" data-decision="request_investigation">Request further investigation</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="chatbot" class="view">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Investigator assistant</p>
+          <h2>Claim chatbot</h2>
+        </div>
+      </div>
+      <div class="chat-panel panel">
+        <div id="chatHistory" class="chat-history"></div>
+        <form id="chatForm" class="chat-input">
+          <input id="chatMessage" placeholder="Ask about a claim..." required>
+          <label class="confirm-check">
+            <input id="chatConfirmed" type="checkbox">
+            Confirm consequential action
+          </label>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="/ui/app.js"></script>
+</body>
+</html>

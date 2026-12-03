@@ -1,0 +1,8 @@
+Depreciation and repair deductions
+
+Repair calculations may be adjusted for depreciation, consumables, deductibles and policy endorsements.
+The final payable amount is determined only after the policy terms and repair evidence are reviewed.
+
+A high claim amount is not inherently illegitimate. A repair estimate that appears inconsistent with
+the claimed amount should be referred for survey or document review rather than rejected automatically.
+
